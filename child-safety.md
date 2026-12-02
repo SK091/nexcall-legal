@@ -11,7 +11,8 @@ NexCall has zero tolerance for child sexual abuse and exploitation (CSAE),
 including child sexual abuse material (CSAM). These are the standards for the
 NexCall app, run by {{ site.grievance_name }}.
 
-NexCall is for people aged 18 and over (see the [terms](terms)).
+NexCall is for people aged 13 and over (see the [terms](terms)). Anyone under 18
+needs permission from a parent or guardian.
 
 ## 1. What is not allowed
 

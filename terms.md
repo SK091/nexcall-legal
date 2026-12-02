@@ -10,7 +10,9 @@ By creating a NexCall account you agree to these terms and to the
 
 ## Who can use NexCall
 
-You must be at least 18. One person, one account: do not share it.
+You must be at least 13. If you are under 18, a parent or guardian must read
+these terms and agree to you using NexCall. One person, one account: do not
+share it.
 
 ## What you must not do
 

@@ -160,8 +160,10 @@ Under the DPDP Act you can:
 
 ## 6. Children
 
-NexCall is not meant for anyone under 18. We do not knowingly create accounts
-for children.
+NexCall is not meant for anyone under 13, and we do not knowingly create
+accounts for them. If you are 13 to 17, use NexCall only with permission from a
+parent or guardian. A parent or guardian can write to us to have the account
+deleted.
 
 ## 7. Security
 
